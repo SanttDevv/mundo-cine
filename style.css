@@ -1,0 +1,527 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+ /* Importa a fonte Quicksand do Google Fonts */
+
+* {
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
+}
+
+:root {
+    --primary-color:  #a020f0; /* Cor primária (roxa) */
+    --secondary-color: #e8eaed; /* Cor secundária (cinza claro) */
+    --tertiary-color: #9aa0a6; /* Cor terciária (cinza médio) */
+    --bg-color: #202124; /* Cor de fundo (cinza escuro) */
+}
+.lightmode{
+    --primary-color:  #a020f0; /* Cor primária (roxa) */
+    --secondary-color: #1a1c1f; /* Cor secundária (cinza claro) */
+    --tertiary-color: #656a6e; /* Cor terciária (cinza médio) */
+    --bg-color: #f5f6f7; /* Cor de fundo (cinza escuro) */
+}
+body {
+    margin: 0; /* Remove a margem padrão do body */
+    background: var(--bg-color); /* Define a cor de fundo usando uma variável */
+    color: var(--secondary-color); /* Define a cor do texto padrão usando uma variável */
+    font-family: "Quicksand", sans-serif; /* Define a família da fonte */
+}
+
+/* --- Transição Suave de Tema --- */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, fill 0.3s ease, border-color 0.3s ease;
+}
+
+#theme-switch{
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+    position: relative; /* Essencial para posicionar os SVGs dentro dele */
+    overflow: hidden; /* Garante que nada "vaze" para fora do círculo */
+}
+#theme-switch svg{
+    fill:var(--secondary-color);
+    position: absolute; /* Coloca os ícones um sobre o outro */
+    transition: transform 0.4s ease, opacity 0.4s ease; /* Anima a rotação e o fade */
+}
+#theme-switch svg:last-child{
+    transform: rotate(-90deg); /* Começa o ícone do sol já girado e escondido */
+    opacity: 0;
+}
+.lightmode #theme-switch svg:first-child{
+    transform: rotate(90deg); /* Gira o ícone da lua para fora ao ativar o lightmode */
+    opacity: 0;
+}
+.lightmode #theme-switch svg:last-child{
+    transform: rotate(0deg); /* Traz o ícone do sol para a posição normal */
+    opacity: 1;
+}
+header {
+    padding: 2rem 1rem; /* Espaçamento interno (2rem em cima/baixo, 1rem nos lados) */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-between; /* Coloca um grupo na esquerda e outro na direita */
+    position: sticky; /* Mantém o cabeçalho fixo no topo ao rolar a página */
+    top: 0; /* Posição do topo quando sticky */
+    background: var(--bg-color); /* Cor de fundo do cabeçalho */
+    z-index: 10; /* Define a ordem de empilhamento para ficar sobre outros elementos */
+    border-bottom: 1px solid var(--bg-color); /* Adiciona uma borda inferior */
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 3rem; /* Espaço entre o ícone de menu e o título */
+}
+
+header h1 {
+    font-family: "Epilogue", sans-serif;
+    margin: 0; /* Remove a margem padrão */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    font-size: 2.5rem; /* Tamanho da fonte ajustado */
+    font-weight: 600; /* Peso da fonte (negrito) */
+    background: linear-gradient(90deg, #6a0dad, #a020f0, #d89cf6); /* Gradiente de cores roxas */
+    background-size: 200% 100%; /* Tamanho do fundo para animação */
+    -webkit-background-clip: text; /* Aplica o fundo apenas ao texto (para Webkit) */
+    background-clip: text; /* Aplica o fundo apenas ao texto */
+    -webkit-text-fill-color: transparent; /* Torna a cor do texto transparente (para Webkit) */
+    background-repeat: no-repeat; /* Não repetir o fundo */
+    animation: moveGradient 6s linear infinite; /* Animação do gradiente */
+    letter-spacing: -0.03em; /* Espaçamento entre letras */
+    color: var(--primary-color); /* Cor de fallback caso o gradiente não funcione */
+}
+
+header > div { /* Seletor para a div da barra de pesquisa */
+    margin-right: 2rem; /* Afasta a barra de pesquisa da borda direita */
+}
+
+#menu-toggle {
+    background: none;
+    border: none;
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+div input {
+    padding: 0.375rem 0.75rem; /* Espaçamento interno */
+    border-radius: 1rem; /* Arredonda as bordas */
+    border: 1px solid var(--tertiary-color); /* Define a borda */
+    background: var(--bg-color); /* Cor de fundo */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-size: 1.5rem; /* Tamanho da fonte */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades */
+    width: 30rem; /* Largura do input */
+    color: var(--secondary-color); /* Cor do texto digitado */
+}
+
+div input::placeholder {
+    font-size: 1.2rem; /* Tamanho da fonte do placeholder */
+    font-weight: 300; /* Peso da fonte do placeholder */
+    color: var(--tertiary-color); /* Cor do texto do placeholder */
+}
+
+div input:focus {
+    outline: none; /* Remove a borda de foco padrão */
+    border-color: var(--bg-color); /* Muda a cor da borda ao focar */
+    box-shadow: 0 0 0 0.1rem var(--tertiary-color); /* Adiciona uma sombra de caixa para indicar foco */
+}
+
+#botao-busca {
+    padding: 1rem 2rem; /* Espaçamento interno */
+    border-radius: 1rem; /* Arredonda as bordas */
+    border: none; /* Remove a borda padrão */
+    cursor: pointer; /* Muda o cursor para uma mão ao passar por cima */
+    font-family: inherit; /* Herda a família da fonte */
+    font-weight: 500; /* Peso da fonte */
+    font-size: 1rem; /* Tamanho da fonte */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Transição suave para cor de fundo e cor do texto */
+    background-color: var(--bg-color); /* Cor de fundo */
+    color: var(--secondary-color); /* Cor do texto */
+    border: 1px solid var(--bg-color); /* Adiciona uma borda */
+}
+
+#botao-busca:hover {
+    background-color: var(--primary-color); /* Muda a cor de fundo ao passar o mouse */
+    color: var(--bg-color); /* Muda a cor do texto ao passar o mouse */
+    box-shadow: 0 0 0 0.1rem #6a0dad; /* Adiciona uma sombra de caixa com a nova cor */
+}
+
+#botao-busca:active {
+    transform: scale(0.98); /* Efeito de clique (diminui o tamanho) */
+}
+
+main {
+    overflow-y: scroll; /* Adiciona uma barra de rolagem vertical se o conteúdo exceder a altura */
+    max-width: 80rem; /* Largura máxima do conteúdo principal */
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
+    margin-top: 2rem; /* Margem no topo */
+    height: calc(100vh - 10rem - 4rem); /* Calcula a altura para preencher o espaço restante da tela */
+}
+
+article {
+    display: flex; /* Habilita o flexbox para alinhar imagem e texto */
+    gap: 1.2rem; /* Espaçamento entre a imagem e o texto */
+    align-items: flex-start; /* Alinha os itens no topo */
+    background: var(--bg-color); /* Fundo sutil para o "balão" */
+    border-radius: 1rem; /* Bordas arredondadas */
+    padding: 0.8rem 1.2rem; /* Espaçamento interno reduzido */
+    margin-bottom: 1.25rem; /* Margem inferior */
+    margin-left: 1rem; /* Margem à esquerda para afastar da borda */
+    box-shadow: none; /* Sem sombra */
+    width: 95%; /* Ajusta a largura para ocupar mais espaço */
+    transition: background-color 0.3s ease, border-bottom-color 0.3s ease; /* Transição suave */
+    border: 3px solid var(--tertiary-color); /* Borda com a cor #9aa0a6 */
+    padding-bottom: 1.2rem; /* Espaçamento interno inferior para dar espaço ao link */
+
+    /* Animação de entrada */
+    opacity: 0; /* Começa invisível */
+    transform: translateY(20px); /* Começa um pouco abaixo */
+    animation: cardFadeIn 0.5s ease-out forwards; /* Aplica a animação */
+}
+
+article img {
+    width: 150px; /* Largura fixa para a imagem */
+    height: auto; /* Altura automática para manter a proporção */
+    border-radius: 0.5rem; /* Bordas arredondadas na imagem */
+    object-fit: cover; /* Garante que a imagem cubra a área designada */
+}
+
+.card-content {
+    flex: 1; /* Permite que o conteúdo de texto ocupe o espaço restante */
+}
+
+article:hover {
+    transform: scale(1.01); /* Aumenta ligeiramente o tamanho ao passar o mouse */
+    cursor: pointer; /* Muda o cursor para uma mão */
+}
+
+article h2 {
+    margin-top: 0; /* Remove a margem superior */
+    font-weight: 600; /* Peso da fonte */
+    font-size: 1.6rem; /* Tamanho da fonte */
+    border-bottom: none; /* Sem borda inferior */
+    padding-bottom: 0; /* Sem espaçamento interno inferior */
+    margin-bottom: 0.25rem; /* Margem inferior */
+    color: var(--primary-color); /* Cor de fallback caso o gradiente não funcione */
+    background: linear-gradient(90deg, #6a0dad, #a020f0, #d89cf6); /* Gradiente de cores roxas */
+    background-size: 200% 100%; /* Tamanho do fundo para animação */
+    -webkit-background-clip: text; /* Aplica o fundo apenas ao texto (para Webkit) */
+    background-clip: text; /* Aplica o fundo apenas ao texto */
+    -webkit-text-fill-color: transparent; /* Torna a cor do texto transparente (para Webkit) */
+    animation: moveGradient 6s linear infinite; /* Animação do gradiente */
+}
+
+article p {
+    margin: 0.5rem 0; /* Margem superior e inferior */
+    line-height: 1.6; /* Altura da linha para melhor legibilidade */
+    font-size: 1rem; /* Tamanho da fonte */
+    margin-bottom: 0.5rem; /* Margem inferior */
+    font-weight: 300; /* Espessura do texto mais fina */
+    color: var(--secondary-color); /* Cor do texto */
+}
+
+article p strong {
+    color: var(--tertiary-color); /* Cor do texto em negrito */
+    font-weight: 400; /* Peso da fonte */
+}
+
+article a {
+    color: var(--primary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    font-weight: 200; /* Peso da fonte */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.footer {
+    position: absolute; /* Posicionamento absoluto em relação ao elemento pai posicionado */
+    bottom: 0; /* Alinha na parte inferior */
+    left: 0; /* Alinha à esquerda */
+    width: 100%; /* Largura total */
+    color: var(--tertiary-color); /* Cor do texto */
+    background-color: var(--bg-color); /* Cor de fundo */
+    padding: 15px 20px; /* Espaçamento interno */
+    border-top: 1px solid #3c4043; /* Borda superior */
+    font-size: 0.8rem; /* Tamanho da fonte */
+}
+
+.footer-location {
+    color: #9aa0a6; /* Cor do texto */
+    margin-bottom: 10px; /* Margem inferior */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores da lista */
+    display: flex; /* Habilita o layout flexbox */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    gap: 15px; /* Espaçamento entre os links */
+}
+
+.footer-links a {
+    color: var(--secondary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado */
+    transition: color 0.2s; /* Transição suave para a cor */
+}
+
+.footer-links a:hover {
+    color: var(--accent-color); /* Muda a cor do link ao passar o mouse (variável não definida) */
+}
+
+@media (max-width: 768px) {
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-direction: column; /* Organiza os itens do cabeçalho em coluna */
+        padding: 1rem; /* Reduz o espaçamento interno */
+    }
+
+    header h1 { /* Estilos para o h1 no cabeçalho em telas menores */
+        text-align: center; /* Centraliza o texto */
+        margin-bottom: 1rem; /* Adiciona margem inferior */
+    }
+
+    div input { /* Estilos para o input em telas menores */
+        width: 90vw; /* Largura baseada na largura da viewport */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte */
+    }
+
+    main { /* Estilos para o main em telas menores */
+        padding: 0 1rem; /* Adiciona espaçamento lateral */
+    }
+
+    article:hover { /* Estilos para o article em telas menores */
+        transform: none; /* Remove o efeito de escala ao passar o mouse */
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 { /* Estilos para o h1 em telas com largura máxima de 480px */
+        font-size: 1rem; /* Reduz ainda mais o tamanho da fonte */
+        max-width: 70%; /* Define uma largura máxima */
+        word-wrap: break-word; /* Permite a quebra de palavras longas */
+    }
+
+    div input, /* Estilos para o input e seu placeholder em telas muito pequenas */
+    div input::placeholder {
+        font-size: 1rem; /* Reduz o tamanho da fonte */
+    }
+
+    article h2 { /* Estilos para o h2 do article em telas muito pequenas */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte */
+    }
+
+    div { /* Estilos para a div do cabeçalho em telas muito pequenas */
+        display: flex; /* Habilita flexbox */
+        align-items: center; /* Alinha itens ao centro */
+        justify-content: center; /* Centraliza itens */
+        flex-direction: column; /* Organiza em coluna */
+        gap: 0.5rem; /* Espaçamento entre os itens */
+    }
+
+    .footer { /* Estilos para o rodapé em telas muito pequenas */
+        display: none; /* Oculta o rodapé */
+    }
+
+    button { /* Estilos para o botão em telas muito pequenas */
+        margin-top: 1rem; /* Adiciona margem no topo */
+    }
+}
+
+/* Define a animação dos cards */
+@keyframes cardFadeIn {
+    to {
+        opacity: 1; /* Fica totalmente visível */
+        transform: translateY(0); /* Volta para a posição original */
+    }
+}
+
+@keyframes moveGradient {
+    0% { background-position: 0% 50%; }
+    50%{ background-position: 100% 50%; }
+    100%{ background-position: 0% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header h1 {
+        animation: none; /* Desativa a animação se o usuário preferir movimento reduzido */
+        background-size: 100% 100%;
+        background-position: 0% 50%;
+    }
+}
+
+/* --- Estilos para a Tela Inicial --- */
+#tela-inicial {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%; /* Ocupa toda a altura do 'main' */
+    text-align: center;
+    color: var(--tertiary-color);
+    animation: fadeIn 1s ease-in-out; /* Animação de entrada suave */
+}
+
+#tela-inicial i {
+    font-size: 5rem; /* Tamanho grande para o ícone */
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+#tela-inicial h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color); /* Cor de fallback caso o gradiente não funcione */
+    background: linear-gradient(90deg, #6a0dad, #a020f0, #d89cf6); /* Gradiente de cores roxas */
+    background-size: 200% 100%; /* Tamanho do fundo para animação */
+    -webkit-background-clip: text; /* Aplica o fundo apenas ao texto (para Webkit) */
+    background-clip: text; /* Aplica o fundo apenas ao texto */
+    -webkit-text-fill-color: transparent; /* Torna a cor do texto transparente (para Webkit) */
+    animation: moveGradient 6s linear infinite; /* Animação do gradiente */
+}
+
+#tela-inicial p {
+    font-size: 1.1rem;
+    max-width: 400px; /* Limita a largura para melhor leitura */
+}
+
+/* Animação para a tela inicial */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Estilos para a Sidebar de Categorias --- */
+#sidebar-categorias {
+    position: fixed;
+    top: 0;
+    left: -300px; /* Começa fora da tela */
+    width: 300px;
+    height: 100%;
+    background-color: var(--bg-color);
+    padding: 1.5rem;
+    z-index: 1000;
+    transition: left 0.3s ease-in-out;
+    overflow-y: auto;
+}
+
+#sidebar-categorias.open {
+    left: 0; /* Move para dentro da tela */
+}
+
+#categorias-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+
+#categorias-toggle i {
+    transition: transform 0.3s ease-in-out;
+}
+
+#categorias-toggle.active i {
+    transform: rotate(180deg);
+}
+
+#sidebar-categorias h2 {
+    color: var(--primary-color);
+    font-weight: 500;
+    margin: 0;
+}
+
+#categorias-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+}
+
+#fechar-sidebar {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    color: var(--tertiary-color);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#lista-categorias {
+    list-style: none;
+    padding: 0.5rem 0 0 0;
+    margin: 0;
+}
+
+#lista-categorias li {
+    padding: 0.75rem 0;
+    color: var(--secondary-color);
+    cursor: pointer;
+    border-bottom: 1px solid var(--tertiary-color);
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+#lista-categorias li:hover {
+    color: var(--primary-color);
+}
+
+#lista-categorias li.active {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+    display: flex;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+#overlay.visible {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* --- Estilos para a Barra de Rolagem --- */
+/* Funciona em navegadores baseados em WebKit (Chrome, Safari, Edge, etc.) */
+
+/* Define a largura e altura da barra de rolagem */
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+/* Fundo da barra de rolagem (a trilha) */
+::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+/* A parte que se move (o "polegar") */
+::-webkit-scrollbar-thumb {
+    background-color: var(--tertiary-color);
+    border-radius: 20px;
+    border: 3px solid var(--bg-color);
+    transition: background-color 0.2s ease;
+}
+
+/* O "polegar" ao passar o mouse por cima */
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--primary-color);
+}

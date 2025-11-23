@@ -1,0 +1,730 @@
+[
+  {
+    "nome": "La La Land",
+    "diretor": "by Damien Chazelle",
+    "descricao": "La La Land é um musical romântico vibrante que segue Mia, uma jovem que sonha em ser atriz, e Sebastian, um pianista apaixonado por jazz. Em meio ao brilho de Los Angeles, eles se apaixonam enquanto correm atrás dos próprios sonhos. O filme mistura músicas inesquecíveis, cenas visualmente deslumbrantes e muita emoção, mostrando como o amor e a ambição podem caminhar juntos — mas nem sempre na mesma direção.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/2/4/0/3/4/4/240344-la-la-land-0-1000-0-1500-crop.jpg?v=053670ff84",
+    "categorias": [ "Musical", "Romance", "Drama" ]
+  },
+  {
+    "nome": "Little Miss Sunshine",
+    "diretor": "by Valerie Faris & Jonathan Dayton",
+    "descricao": "Little Miss Sunshine conta a história da família Hoover, um grupo totalmente desajustado que cai na estrada para levar a pequena Olive a um concurso de beleza infantil. A viagem vira um caos cheio de brigas, crises e momentos engraçados, mas também mostra como, no fim, eles se unem do jeito mais inesperado. É um filme leve, tocante e cheio de humor ácido sobre família, fracassos e amor real.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/h6/xm/om/q7/dOeM4R55TsAFBXCPNIDDMiJkePr-0-1000-0-1500-crop.jpg?v=09383296c6",
+    "categorias": [ "Comédia", "Drama", "Indie" ]
+  },
+  {
+    "nome": "Parasita",
+    "diretor": "by Bong Joon Ho",
+    "descricao": "Parasita é um suspense de comédia sombria sobre a luta de classes. A pobre família Kim se infiltra para trabalhar para a rica família Park, desencadeando uma série de eventos inesperados e desastrosos. É um filme afiado, cheio de suspense e que provoca reflexão.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/4/2/6/4/0/6/426406-parasite-0-1000-0-1500-crop.jpg?v=8f5653f710",
+    "categorias": [ "Suspense", "Comédia", "Drama" ]
+  },
+  {
+    "nome": "Tudo em Todo o Lugar ao Mesmo Tempo",
+    "diretor": "by Daniel Kwan & Daniel Scheinert",
+    "descricao": "Uma imigrante chinesa idosa é arrastada para uma aventura insana, onde só ela pode salvar o mundo explorando outros universos e se conectando com as vidas que poderia ter levado. Um filme selvagem, imaginativo e surpreendentemente emocionante sobre família, identidade e bondade.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/4/7/4/4/7/4/474474-everything-everywhere-all-at-once-0-1000-0-1500-crop.jpg?v=281f1a041e",
+    "categorias": [ "Ação", "Ficção Científica", "Comédia", "Drama" ]
+  },
+  {
+    "nome": "O Poderoso Chefão",
+    "diretor": "by Francis Ford Coppola",
+    "descricao": "O patriarca de uma dinastia do crime organizado transfere o controle de seu império clandestino para seu filho relutante. Uma obra-prima do cinema que explora temas de família, poder e corrupção na máfia ítalo-americana.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/8/1/8/51818-the-godfather-0-1000-0-1500-crop.jpg?v=bca8b67402",
+    "categorias": [ "Crime", "Drama", "Clássico" ]
+  },
+  {
+    "nome": "O Poderoso Chefão: Parte II",
+    "diretor": "by Francis Ford Coppola",
+    "descricao": "Expandindo a saga da família Corleone, o filme intercala a ascensão de Michael como o novo Don e a jornada de seu pai, Vito, da Sicília para a América. Uma sequência magistral sobre poder, família e traição.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/8/1/6/51816-the-godfather-part-ii-0-1000-0-1500-crop.jpg?v=6a49853f25",
+    "categorias": [ "Crime", "Drama", "Clássico" ]
+  },
+  {
+    "nome": "Pulp Fiction",
+    "diretor": "by Quentin Tarantino",
+    "descricao": "As vidas de dois assassinos de aluguel, um boxeador, um gângster e sua esposa, e um casal de assaltantes de lanchonete se entrelaçam em quatro contos de violência e redenção. Um filme estiloso e influente, conhecido por sua narrativa não linear e diálogos espirituosos.",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/8/82/Pulp_Fiction_cover.jpg",
+    "categorias": [ "Crime", "Comédia", "Suspense" ]
+  },
+  {
+    "nome": "Homem-Aranha no Aranhaverso",
+    "diretor": "by Bob Persichetti, Peter Ramsey & Rodney Rothman",
+    "descricao": "O adolescente Miles Morales se torna o Homem-Aranha de sua realidade, cruzando caminhos com cinco versões de outras dimensões para impedir uma ameaça a todas as realidades. Um filme de animação visualmente inovador e comovente que redefine o gênero de super-heróis.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/2/5/1/9/4/3/251943-spider-man-into-the-spider-verse-0-1000-0-1500-crop.jpg?v=538fe0ada6",
+    "categorias": [ "Animação", "Ação", "Aventura" ]
+  },
+  {
+    "nome": "12 Homens e uma Sentença",
+    "diretor": "by Sidney Lumet",
+    "descricao": "Em uma sala de júri, um homem cético tenta convencer os outros onze jurados de que o caso não é tão simples quanto parece, lutando contra o preconceito e a apatia para evitar um erro judicial. Um drama intenso que se desenrola quase inteiramente em um único cômodo.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/7/0/0/51700-12-angry-men-0-1000-0-1500-crop.jpg?v=b8aaf291a9",
+    "categorias": [ "Drama", "Suspense", "Clássico" ]
+  },
+  {
+    "nome": "A Viagem de Chihiro",
+    "diretor": "by Hayao Miyazaki",
+    "descricao": "Uma menina de 10 anos se perde em um mundo mágico e misterioso habitado por deuses e monstros. Para salvar seus pais e encontrar o caminho de volta, ela precisa trabalhar em uma casa de banhos para espíritos. Uma animação deslumbrante e imaginativa do Studio Ghibli.",
+    "imagem": "https://www.sescpr.com.br/wp-content/uploads/2021/12/viagem-de-chihiro.jpg",
+    "categorias": [ "Animação", "Fantasia", "Aventura" ]
+  },
+  {
+    "nome": "O Senhor dos Anéis: O Retorno do Rei",
+    "diretor": "by Peter Jackson",
+    "descricao": "A jornada épica de Frodo e Sam para destruir o Um Anel chega ao seu clímax na Montanha da Perdição, enquanto seus amigos lideram um exército desesperado contra as forças de Sauron. A conclusão monumental de uma das maiores trilogias do cinema.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/zs/nt/u4/uz/xieWkPAgQrrk5wOyncayPd65hrp-0-1000-0-1500-crop.jpg?v=4c89d05285",
+    "categorias": [ "Fantasia", "Aventura", "Ação" ]
+  },
+  {
+    "nome": "Cidade de Deus",
+    "diretor": "by Fernando Meirelles & Kátia Lund",
+    "descricao": "Contado pela perspectiva do jovem Buscapé, o filme retrata o crescimento do crime organizado na Cidade de Deus, uma favela do Rio de Janeiro, ao longo de várias décadas. Um olhar visceral, enérgico e inesquecível sobre a vida, a violência e a sobrevivência.",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/1/10/CidadedeDeus.jpg",
+    "categorias": [ "Crime", "Drama", "Nacional" ]
+  },
+  {
+    "nome": "Batman: O Cavaleiro das Trevas",
+    "diretor": "by Christopher Nolan",
+    "descricao": "Quando o anarquista Coringa mergulha Gotham no caos, Batman precisa levar suas habilidades ao limite para deter seu maior inimigo. Um thriller de super-herói sombrio e complexo que questiona a linha entre herói e vigilante.",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/d/d1/The_Dark_Knight.jpg",
+    "categorias": [ "Ação", "Suspense", "Crime" ]
+  },
+  {
+    "nome": "Retrato de uma Jovem em Chamas",
+    "diretor": "by Céline Sciamma",
+    "descricao": "No século 18, uma pintora é contratada para fazer o retrato de casamento de uma jovem relutante em uma ilha isolada. À medida que se observam, uma intimidade proibida e inesquecível floresce entre elas. Um romance visualmente deslumbrante e profundamente comovente.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/4/6/0/8/3/0/460830-portrait-of-a-lady-on-fire-0-1000-0-1500-crop.jpg?v=79b0f67aa9",
+    "categorias": [ "Romance", "Drama", "Histórico" ]
+  },
+  {
+    "nome": "2001: Uma Odisseia no Espaço",
+    "diretor": "by Stanley Kubrick",
+    "descricao": "Uma jornada pela evolução humana, desde a pré-história até a exploração espacial, guiada por um misterioso monolito preto. Uma obra-prima da ficção científica que desafia a mente e deslumbra os sentidos com seus visuais revolucionários e temas filosóficos.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/9/8/7/51987-2001-a-space-odyssey-0-1000-0-1500-crop.jpg?v=a69c46a272",
+    "categorias": [ "Ficção Científica", "Clássico", "Aventura" ]
+  },
+  {
+    "nome": "GoodFellas",
+    "diretor": "by Martin Scorsese",
+    "descricao": "A ascensão e queda de Henry Hill, um mafioso da vida real que viveu o glamour e a brutalidade do crime organizado em Nova York. Um filme eletrizante e estiloso que mergulha de cabeça no mundo da máfia com energia contagiante.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/3/8/3/51383-goodfellas-0-1000-0-1500-crop.jpg?v=c6c265f228",
+    "categorias": [ "Crime", "Drama", "Biografia" ]
+  },
+  {
+    "nome": "Clube da Luta",
+    "diretor": "by David Fincher",
+    "descricao": "Um homem de escritório insone, descontente com sua vida capitalista, forma um clube de luta clandestino com o carismático Tyler Durden. O que começa como uma válvula de escape logo se transforma em um movimento subversivo muito maior. Um filme cult, provocador e cheio de reviravoltas.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/5/6/8/51568-fight-club-0-1000-0-1500-crop.jpg?v=768b32dfa4",
+    "categorias": [ "Suspense", "Drama", "Cult" ]
+  },
+  {
+    "nome": "Um Sonho de Liberdade",
+    "diretor": "by Frank Darabont",
+    "descricao": "Após ser condenado injustamente pelo assassinato de sua esposa, um banqueiro passa duas décadas na prisão de Shawshank, onde encontra amizade e esperança em meio à brutalidade. Uma história poderosa sobre resiliência e o poder do espírito humano.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/7l/hn/46/uz/zGINvGjdlO6TJRu9wESQvWlOKVT-0-1000-0-1500-crop.jpg?v=8736d1c395",
+    "categorias": [ "Drama", "Crime" ]
+  },
+  {
+    "nome": "O Iluminado",
+    "diretor": "by Stanley Kubrick",
+    "descricao": "Um homem aceita um emprego como zelador de inverno em um hotel isolado, levando sua família consigo. A presença sinistra do hotel logo começa a corroer sua sanidade, transformando a estadia em um pesadelo aterrorizante. Um clássico do terror psicológico.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/7s/m2/bw/d0/caoYMcjUamGoBVy65i1AHJBvdzw-0-1000-0-1500-crop.jpg?v=88d9d6cce4",
+    "categorias": [ "Terror", "Suspense", "Clássico" ]
+  },
+  {
+    "nome": "Blade Runner: O Caçador de Androides",
+    "diretor": "by Ridley Scott",
+    "descricao": "Em uma Los Angeles distópica de 2019, um ex-policial é encarregado de caçar um grupo de replicantes (androides) que se rebelaram. Um marco da ficção científica noir que explora o que significa ser humano.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/85/io/38/dz/vfzE3pjE5G7G7kcZWrA3fnbZo7V-0-1000-0-1500-crop.jpg?v=0d5de70f0d",
+    "categorias": [ "Ficção Científica", "Suspense", "Cult" ]
+  },
+  {
+    "nome": "Forrest Gump: O Contador de Histórias",
+    "diretor": "by Robert Zemeckis",
+    "descricao": "A vida de um homem simples e de bom coração que, por acaso, testemunha e influencia alguns dos eventos mais importantes da história dos Estados Unidos na segunda metade do século XX. Uma jornada emocionante e agridoce pela vida.",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/c/c0/ForrestGumpPoster.jpg",
+    "categorias": [ "Drama", "Comédia", "Romance" ]
+  },
+  {
+    "nome": "Os Sete Samurais",
+    "diretor": "by Akira Kurosawa",
+    "descricao": "No Japão do século XVI, um vilarejo de agricultores contrata sete samurais sem mestre para protegê-los de bandidos. Uma obra-prima épica que influenciou inúmeros filmes de ação e aventura com sua história de honra, sacrifício e coragem.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/ji/5q/0k/rv/v6xrz4fr92KY1oNC3HsEvrsvR1n-0-1000-0-1500-crop.jpg?v=973d70bb0c",
+    "categorias": [ "Ação", "Aventura", "Drama", "Clássico" ]
+  },
+  {
+    "nome": "Matrix",
+    "diretor": "by Lana Wachowski & Lilly Wachowski",
+    "descricao": "Um hacker descobre que a realidade que ele conhece é uma simulação criada por máquinas e se junta a uma rebelião para libertar a humanidade. Um filme de ação e ficção científica revolucionário que redefiniu o gênero no início do século.",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/c/c1/The_Matrix_Poster.jpg",
+    "categorias": [ "Ação", "Ficção Científica", "Cult" ]
+  },
+  {
+    "nome": "O Resgate do Soldado Ryan",
+    "diretor": "by Steven Spielberg",
+    "descricao": "Durante a invasão da Normandia na Segunda Guerra Mundial, um grupo de soldados americanos é enviado em uma perigosa missão para encontrar e trazer de volta um soldado cujos três irmãos foram mortos em combate. Um retrato brutal e realista da guerra.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/hz/fu/r7/y7/35CMz4t7PuUiQqt5h4u5nbrXZlF-0-1000-0-1500-crop.jpg?v=3a667509e0",
+    "categorias": [ "Guerra", "Drama", "Ação", "Histórico" ]
+  },
+  {
+    "nome": "WALL·E",
+    "diretor": "by Andrew Stanton",
+    "descricao": "Em um futuro distante, um pequeno robô coletor de lixo embarca em uma jornada espacial que decidirá o destino da humanidade. Uma animação encantadora e visualmente deslumbrante com uma poderosa mensagem ambiental e uma história de amor universal.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/4/5/9/9/4/45994-walle-0-1000-0-1500-crop.jpg?v=ad27f0ceac",
+    "categorias": [ "Animação", "Ficção Científica", "Aventura" ]
+  },
+  {
+    "nome": "O Silêncio dos Inocentes",
+    "diretor": "by Jonathan Demme",
+    "descricao": "Uma jovem estagiária do FBI busca a ajuda de um brilhante e manipulador assassino canibal para capturar outro serial killer. Um suspense psicológico arrepiante, marcado por atuações inesquecíveis e uma tensão constante.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/7/8/2/51782-the-silence-of-the-lambs-0-1000-0-1500-crop.jpg?v=18d88bdff4",
+    "categorias": [ "Suspense", "Terror", "Crime" ]
+  },
+  {
+    "nome": "Três Homens em Conflito",
+    "diretor": "by Sergio Leone",
+    "descricao": "Durante a Guerra Civil Americana, três homens — o Bom, o Mau e o Feio — competem para encontrar um tesouro enterrado. O faroeste espaguete definitivo, famoso por sua trilha sonora icônica, cinematografia estilosa e duelos tensos.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/6/6/6/51666-the-good-the-bad-and-the-ugly-0-1000-0-1500-crop.jpg?v=9474a84e63",
+    "categorias": [ "Faroeste", "Aventura", "Ação", "Clássico" ]
+  },
+  {
+    "nome": "Moonlight",
+    "diretor": "by Barry Jenkins",
+    "descricao": "Acompanhando três fases da vida de Chiron, um jovem negro que cresce em uma comunidade pobre de Miami, o filme explora sua jornada de autodescoberta, identidade e sexualidade. Um drama sensível e visualmente poético, vencedor do Oscar de Melhor Filme.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/90/gn/c7/9k/qAwFbszz0kRyTuXmMeKQZCX3Q2O-0-1000-0-1500-crop.jpg?v=192bde15c6",
+    "categorias": [ "Drama", "Indie" ]
+  },
+  {
+    "nome": "Corra!",
+    "diretor": "by Jordan Peele",
+    "descricao": "Um jovem fotógrafo negro viaja para conhecer os pais de sua namorada branca, mas o que começa como um fim de semana estranho rapidamente se transforma em um pesadelo sinistro. Um terror socialmente consciente, inteligente e cheio de suspense.",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/f250e226eb729d54fd4c5d3c020b1f5e3bb6f98bc483de751d80b17070d5dec8.jpg",
+    "categorias": [ "Terror", "Suspense", "Mistério" ]
+  },
+  {
+    "nome": "O Fabuloso Destino de Amélie Poulain",
+    "diretor": "by Jean-Pierre Jeunet",
+    "descricao": "Amélie, uma garçonete tímida em Paris, decide secretamente orquestrar pequenos momentos de alegria na vida das pessoas ao seu redor, descobrindo o amor no processo. Uma comédia romântica encantadora e visualmente criativa que celebra as pequenas alegrias da vida.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/ly/0v/ey/u7/pM20xF4WFyX7G3ie0YBXFp75aEC-0-1000-0-1500-crop.jpg?v=bc8a28c252",
+    "categorias": [ "Comédia", "Romance", "Fantasia" ]
+  },
+  {
+    "nome": "Cantando na Chuva",
+    "diretor": "by Stanley Donen & Gene Kelly",
+    "descricao": "Na transição do cinema mudo para o falado, um astro popular e sua parceira de tela com uma voz terrível precisam se adaptar. Um musical clássico, vibrante e hilário, considerado um dos melhores de todos os tempos.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/xc/8e/3x/nt/nUP6Kna8oiUl2VNbEQ4BJhTcpO8-0-1000-0-1500-crop.jpg?v=2c7de99ac3",
+    "categorias": [ "Musical", "Comédia", "Romance", "Clássico" ]
+  },
+  {
+    "nome": "Alien",
+    "diretor": "by Ridley Scott",
+    "descricao": "A tripulação de uma nave espacial comercial atende a um sinal de socorro de uma lua desconhecida e acaba trazendo a bordo uma forma de vida aterrorizante e mortal. Uma obra-prima que mistura ficção científica e terror claustrofóbico.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/8v/f1/qw/aa/bg7K6VtUG7Ew70gQj6SSroD5d4R-0-1000-0-1500-crop.jpg?v=a932f9e98e",
+    "categorias": [ "Terror", "Ficção Científica", "Suspense" ]
+  },
+  {
+    "nome": "Your Name.",
+    "diretor": "by Makoto Shinkai",
+    "descricao": "Dois estudantes do ensino médio, uma garota do campo e um garoto de Tóquio, misteriosamente começam a trocar de corpo. Eles tentam se comunicar e lidar com a situação, mas um evento cósmico ameaça separá-los para sempre. Uma animação japonesa deslumbrante e emocionante.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/md/ku/l7/m5/xq1Ugd62d23K2knRUx6xxuALTZB-0-1000-0-1500-crop.jpg?v=443be7928f",
+    "categorias": [ "Animação", "Romance", "Fantasia", "Drama" ]
+  },
+  {
+    "nome": "Lady Bird",
+    "diretor": "by Greta Gerwig",
+    "descricao": "Uma adolescente artisticamente inclinada navega pelo último ano do ensino médio, lidando com sua relação turbulenta com a mãe, amizades e o primeiro amor. Um retrato espirituoso e comovente sobre amadurecimento e a busca por identidade.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/3/2/6/2/7/9/326279-lady-bird-0-1000-0-1500-crop.jpg?v=754ff28eb4",
+    "categorias": [ "Drama", "Comédia", "Indie" ]
+  },
+  {
+    "nome": "Mad Max: Estrada da Fúria",
+    "diretor": "by George Miller",
+    "descricao": "Em um deserto pós-apocalíptico, Max se une à Imperatriz Furiosa, uma mulher que foge de um tirano com suas esposas. O resultado é uma perseguição implacável e espetacular. Um filme de ação frenético, visualmente impressionante e cheio de adrenalina.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/6/2/7/8/0/62780-mad-max-fury-road-0-1000-0-1500-crop.jpg?v=37c5424b1f",
+    "categorias": [ "Ação", "Ficção Científica", "Aventura" ]
+  },
+  {
+    "nome": "O Grande Hotel Budapeste",
+    "diretor": "by Wes Anderson",
+    "descricao": "As aventuras de Gustave H., o lendário concierge de um famoso hotel europeu, e seu protegido, Zero Moustafa. Uma comédia visualmente simétrica, charmosa e cheia de personagens excêntricos, ambientada entre as duas Guerras Mundiais.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/9/5/1/1/3/95113-the-grand-budapest-hotel-0-1000-0-1500-crop.jpg?v=6ac71cf4ba",
+    "categorias": [ "Comédia", "Aventura", "Drama" ]
+  },
+  {
+    "nome": "Onde os Fracos Não Têm Vez",
+    "diretor": "by Joel Coen & Ethan Coen",
+    "descricao": "Um caçador encontra uma maleta de dinheiro no local de um negócio de drogas que deu errado, desencadeando uma perseguição implacável por um assassino psicopata e um xerife desiludido. Um neo-western sombrio e tenso dos irmãos Coen.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/dr/hr/pz/ez/ehLb2SQ3djlA1FrQKbP2WO3VH09-0-1000-0-1500-crop.jpg?v=6489920a92",
+    "categorias": [ "Suspense", "Crime", "Drama" ]
+  },
+  {
+    "nome": "Interestelar",
+    "diretor": "by Christopher Nolan",
+    "descricao": "Em um futuro onde a Terra está morrendo, um grupo de astronautas viaja por um buraco de minhoca em busca de um novo lar para a humanidade. Uma odisseia espacial épica sobre amor, sacrifício e a sobrevivência da nossa espécie.",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/3/3a/Interstellar_Filme.png",
+    "categorias": [ "Ficção Científica", "Drama", "Aventura" ]
+  },
+  {
+    "nome": "Brilho Eterno de uma Mente sem Lembranças",
+    "diretor": "by Michel Gondry",
+    "descricao": "Após um término doloroso, um casal decide apagar um ao outro de suas memórias. Mas, durante o processo, eles redescobrem o que os uniu. Uma história de amor surreal, criativa e profundamente melancólica.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/ay/bp/kl/1y/uBfQ7IGpi0jXSP3GPCzp9Pzm10v-0-1000-0-1500-crop.jpg?v=116621c401",
+    "categorias": [ "Romance", "Drama", "Ficção Científica" ]
+  },
+  {
+    "nome": "A Lista de Schindler",
+    "diretor": "by Steven Spielberg",
+    "descricao": "A história real de Oskar Schindler, um empresário alemão que salvou mais de mil judeus do Holocausto ao empregá-los em suas fábricas. Um filme poderoso e comovente sobre a humanidade em tempos de guerra.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/bz/1x/em/jr/yPisjyLweCl1tbgwgtzBCNCBle-0-1000-0-1500-crop.jpg?v=ca5215c5a9",
+    "categorias": [ "Drama", "Histórico", "Guerra", "Biografia" ]
+  },
+  {
+    "nome": "Psicose",
+    "diretor": "by Alfred Hitchcock",
+    "descricao": "Uma secretária em fuga se hospeda em um motel isolado administrado por um jovem perturbado e sua mãe dominadora. Um marco do suspense que chocou o público e mudou o cinema para sempre.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/5/7/8/51578-psycho-0-1000-0-1500-crop.jpg?v=7250c49dcd",
+    "categorias": [ "Terror", "Suspense", "Clássico" ]
+  },
+  {
+    "nome": "Cinema Paradiso",
+    "diretor": "by Giuseppe Tornatore",
+    "descricao": "Um cineasta famoso relembra sua infância em uma pequena vila na Sicília, onde desenvolveu uma amizade com o projecionista do cinema local e se apaixonou pela sétima arte. Uma carta de amor ao cinema e à nostalgia.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/4/5/4/9/3/45493-cinema-paradiso-0-1000-0-1500-crop.jpg?v=8e66264ed4",
+    "categorias": [ "Drama", "Comédia", "Romance" ]
+  },
+  {
+    "nome": "Apocalypse Now",
+    "diretor": "by Francis Ford Coppola",
+    "descricao": "Durante a Guerra do Vietnã, um capitão do exército é enviado em uma missão perigosa para assassinar um coronel renegado que se declarou um deus em meio à selva. Uma jornada alucinante e febril ao coração das trevas.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/2/6/9/0/2690-apocalypse-now-0-1000-0-1500-crop.jpg?v=d4f99c09a3",
+    "categorias": [ "Guerra", "Drama", "Aventura" ]
+  },
+  {
+    "nome": "A Chegada",
+    "diretor": "by Denis Villeneuve",
+    "descricao": "Quando naves alienígenas pousam ao redor do mundo, uma linguista é recrutada para tentar se comunicar com os visitantes. O que ela descobre pode mudar sua vida e o futuro da humanidade. Uma ficção científica inteligente e emocionante.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/3u/dy/qd/qd/4Iu5f2nv7huqvuYkmZvSPOtbFjs-0-1000-0-1500-crop.jpg?v=0fc28fdf2c",
+    "categorias": [ "Ficção Científica", "Drama", "Mistério" ]
+  },
+  {
+    "nome": "O Labirinto do Fauno",
+    "diretor": "by Guillermo del Toro",
+    "descricao": "Na Espanha fascista de 1944, uma menina sonhadora escapa da crueldade de seu padrasto para um mundo de fantasia sombrio e mágico. Um conto de fadas para adultos, visualmente deslumbrante e emocionalmente devastador.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/0/4/7/51047-pan-s-labyrinth-0-1000-0-1500-crop.jpg?v=79f89e7325",
+    "categorias": [ "Fantasia", "Drama", "Guerra" ]
+  },
+  {
+    "nome": "Casablanca",
+    "diretor": "by Michael Curtiz",
+    "descricao": "Em meio à Segunda Guerra Mundial, um cínico dono de boate americano reencontra um antigo amor que precisa de sua ajuda para escapar dos nazistas. Um clássico atemporal sobre amor, sacrifício e dever, repleto de diálogos icônicos.",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b3/CasablancaPoster-Gold.jpg",
+    "categorias": [ "Romance", "Drama", "Guerra", "Clássico" ]
+  },
+  {
+    "nome": "Crepúsculo dos Deuses",
+    "diretor": "by Billy Wilder",
+    "descricao": "Um roteirista em dificuldades se envolve com uma estrela esquecida do cinema mudo que sonha com um retorno triunfal às telas. Uma crítica sombria e fascinante à crueldade de Hollywood.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/5/2/2/51522-sunset-boulevard-0-1000-0-1500-crop.jpg?v=75e49b76e3",
+    "categorias": [ "Drama", "Suspense", "Clássico" ]
+  },
+  {
+    "nome": "Whiplash: Em Busca da Perfeição",
+    "diretor": "by Damien Chazelle",
+    "descricao": "Um jovem e ambicioso baterista de jazz é levado ao limite por seu instrutor abusivo e implacável. Um duelo psicológico eletrizante sobre a busca pela grandeza e o preço da perfeição.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/cl/dn/kr/f1/4C9LHDxMsoYI0S3iMPZdm3Oevwo-0-1000-0-1500-crop.jpg?v=d13ea36528",
+    "categorias": [ "Drama", "Música", "Suspense" ]
+  },
+  {
+    "nome": "O Enigma de Outro Mundo",
+    "diretor": "by John Carpenter",
+    "descricao": "Uma equipe de pesquisadores na Antártida é aterrorizada por uma forma de vida alienígena que pode assumir a aparência de suas vítimas. Um clássico do terror e da ficção científica, mestre em criar paranoia e suspense.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/t3/qn/vs/p5/s5fH3GqFcHbi2F0NSBSh4KRNTc0-0-1000-0-1500-crop.jpg?v=01880125bb",
+    "categorias": [ "Terror", "Ficção Científica", "Suspense" ]
+  },
+  {
+    "nome": "Bastardos Inglórios",
+    "diretor": "by Quentin Tarantino",
+    "descricao": "Na França ocupada pelos nazistas durante a Segunda Guerra, um grupo de soldados judeus-americanos espalha o terror entre o Terceiro Reich, enquanto uma jovem judia planeja sua própria vingança. Uma história de guerra alternativa, estilosa e cheia de tensão.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/4/1/3/5/2/41352-inglourious-basterds-0-1000-0-1500-crop.jpg?v=0c74c673e0",
+    "categorias": [ "Guerra", "Ação", "Drama" ]
+  },
+  {
+    "nome": "Oldboy",
+    "diretor": "by Park Chan-wook",
+    "descricao": "Um homem é sequestrado e mantido em cativeiro por 15 anos sem saber o motivo. Ao ser subitamente libertado, ele tem cinco dias para encontrar seu captor e descobrir a verdade. Um thriller de vingança sul-coreano, brutal e inesquecível.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/4/5/4/51454-oldboy-0-1000-0-1500-crop.jpg?v=294dbcadef",
+    "categorias": [ "Suspense", "Ação", "Mistério" ]
+  },
+  {
+    "nome": "Amadeus",
+    "diretor": "by Miloš Forman",
+    "descricao": "A vida, o sucesso e os problemas do compositor Wolfgang Amadeus Mozart, contados pela perspectiva de Antonio Salieri, o invejoso compositor da corte que alega ter assassinado seu rival. Um drama biográfico suntuoso e cativante.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/bn/hr/ki/ay/eP2pJudgGzUlo2kZuh0tF1MInsb-0-1000-0-1500-crop.jpg?v=907dc282ae",
+    "categorias": [ "Drama", "Biografia", "Música", "Histórico" ]
+  },
+  {
+    "nome": "Dr. Fantástico",
+    "diretor": "by Stanley Kubrick",
+    "descricao": "Um general americano enlouquecido ordena um ataque nuclear à União Soviética, e um grupo de políticos e generais tenta desesperadamente impedir o apocalipse. Uma sátira sombria e hilária sobre a Guerra Fria e a loucura nuclear.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/2/1/8/51218-dr-strangelove-or-how-i-learned-to-stop-worrying-and-love--0-1000-0-1500-crop.jpg?v=c814dfbae0",
+    "categorias": [ "Comédia", "Guerra", "Sátira" ]
+  },
+  {
+    "nome": "Taxi Driver",
+    "diretor": "by Martin Scorsese",
+    "descricao": "Um veterano do Vietnã mentalmente instável trabalha como motorista de táxi noturno em Nova York, onde a decadência e a violência da cidade o levam a um ponto de ruptura. Um estudo de personagem sombrio e visceral.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/9/4/7/51947-taxi-driver-0-1000-0-1500-crop.jpg?v=3ae07cca2d",
+    "categorias": [ "Drama", "Crime", "Suspense" ]
+  },
+  {
+    "nome": "O Show de Truman",
+    "diretor": "by Peter Weir",
+    "descricao": "Um homem alegre descobre que toda a sua vida é, na verdade, um reality show de televisão transmitido 24 horas por dia, e ele é a única pessoa que não sabe disso. Uma comédia dramática inteligente e profética sobre mídia e livre-arbítrio.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/xx/io/jp/45/the-truman-show-0-1000-0-1500-crop.jpg?v=704ba393f7",
+    "categorias": [ "Comédia", "Drama", "Sátira" ]
+  },
+  {
+    "nome": "Ela",
+    "diretor": "by Spike Jonze",
+    "descricao": "Em um futuro próximo, um escritor solitário desenvolve uma relação improvável com um sistema operacional avançado, projetado para atender a todas as suas necessidades. Um romance de ficção científica sensível e melancólico sobre amor e conexão na era digital.",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/au/nb/i6/lq/fsoTLnUXEUTNuVCBxAJMY0HPPd-0-1000-0-1500-crop.jpg?v=16789732be",
+    "categorias": [ "Romance", "Ficção Científica", "Drama" ]
+  },
+  {
+    "nome": "Fargo",
+    "diretor": "by Joel Coen & Ethan Coen",
+    "descricao": "Uma chefe de polícia grávida investiga uma série de assassinatos que se desenrolam depois que um vendedor de carros endividado contrata dois criminosos para sequestrar sua esposa. Uma comédia de humor negro e crime, cheia de personagens peculiares e violência inesperada.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/7/8/1/51781-fargo-0-1000-0-1500-crop.jpg?v=44835e3b35",
+    "categorias": [ "Crime", "Comédia", "Suspense" ]
+  },
+  {
+    "nome": "Central do Brasil",
+    "diretor": "by Walter Salles",
+    "descricao": "Uma ex-professora que escreve cartas para analfabetos na estação Central do Brasil ajuda um menino a encontrar seu pai após a morte de sua mãe. Juntos, eles embarcam em uma jornada pelo interior do Nordeste, criando um laço inesperado. Um filme emocionante sobre amizade, esperança e a busca por identidade.",
+    "imagem": "https://image.tmdb.org/t/p/original/qfyWFhUhqeNRU9HmCaBDAxVKRZ9.jpg",
+    "categorias": [ "Drama", "Nacional" ]
+  },
+  {
+    "nome": "Tropa de Elite",
+    "diretor": "by José Padilha",
+    "descricao": "O Capitão Nascimento, do BOPE, busca um substituto para seu posto enquanto lida com a violência das favelas do Rio de Janeiro e a corrupção policial. Um olhar intenso e controverso sobre a guerra contra o tráfico, mostrando a brutalidade de ambos os lados.",
+    "imagem": "https://s2-globo-play.glbimg.com/rOGnGWLhW5-nK1c6vbd_sjDLC58=/362x536/https://s2-globo-play.glbimg.com/Pc-KaOwE223t_lgwaq0_0MWgGoo=/https://s2.glbimg.com/gTW5Vt_lxmJFGaSluIRUhKJUG0M=/i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2021/P/r/BQv2jORCOX9RCPMvTt5A/2020-1332-tropa-de-elite-poster.jpg",
+    "categorias": [ "Ação", "Crime", "Drama", "Nacional" ]
+  },
+  {
+    "nome": "Bacurau",
+    "diretor": "by Kleber Mendonça Filho & Juliano Dornelles",
+    "descricao": "Pouco após a morte de sua matriarca, os moradores de um pequeno vilarejo no sertão brasileiro descobrem que sua cidade desapareceu dos mapas. Quando uma série de eventos bizarros começa a acontecer, eles precisam se unir para lutar por sua sobrevivência. Um faroeste sci-fi único e poderoso.",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/3/7/8/6/0/1/378601-bacurau-0-1000-0-1500-crop.jpg?v=9dd3486e4c",
+    "categorias": [ "Ficção Científica", "Suspense", "Nacional" ]
+  },
+  {
+    "nome": "O Auto da Compadecida",
+    "diretor": "by Guel Arraes",
+    "descricao": "As aventuras de João Grilo, um sertanejo pobre e mentiroso, e seu amigo Chicó, o mais covarde dos homens. Ambos lutam pelo pão de cada dia e enganam a todos no pequeno vilarejo de Taperoá, até o dia em que precisam enfrentar o temido cangaceiro e o próprio juízo final. Uma comédia clássica e amada da cultura brasileira.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BOGExNzZlMWMtOWY5OC00NjFhLTljOGYtM2MxMTViYTI4ZDQ5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "categorias": [ "Comédia", "Aventura", "Nacional", "Fantasia" ]
+  },
+  {
+    "nome": "Que Horas Ela Volta?",
+    "diretor": "by Anna Muylaert",
+    "descricao": "Val, uma pernambucana que trabalha como babá e empregada doméstica para uma família rica em São Paulo, tem sua rotina abalada quando sua filha adolescente vem para a cidade prestar vestibular. A presença da jovem na casa expõe as tensas e não ditas barreiras sociais. Um drama socialmente perspicaz e comovente.",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/074577ce3287d90567f2f3982f0f142b8c8745fe2e35f8f17eae9ffd7066de5e.jpg",
+    "categorias": [ "Drama", "Nacional" ]
+  },
+  {
+    "nome": "A Origem",
+    "diretor": "by Christopher Nolan",
+    "descricao": "Um ladrão especializado em extrair informações do subconsciente das pessoas durante o sonho é contratado para uma tarefa impossível: plantar uma ideia na mente de um alvo. Uma ficção científica complexa e visualmente espetacular sobre a natureza da realidade.",
+    "imagem": "https://images.justwatch.com/poster/241712232/s718/a-origem.jpg",
+    "categorias": [ "Ficção Científica", "Ação", "Suspense" ]
+  },
+  {
+    "nome": "O Grande Lebowski",
+    "diretor": "by Joel Coen & Ethan Coen",
+    "descricao": "'O Nota', um cara preguiçoso de Los Angeles, é confundido com um milionário de mesmo nome, o que o arrasta para um mundo bizarro de sequestro, niilistas e boliche. Uma comédia cult dos irmãos Coen, cheia de diálogos memoráveis e personagens excêntricos.",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/thumb/0/0c/The_Big_Lebowski.jpg/250px-The_Big_Lebowski.jpg",
+    "categorias": [ "Comédia", "Cult", "Crime" ]
+  },
+  {
+    "nome": "Laranja Mecânica",
+    "diretor": "by Stanley Kubrick",
+    "descricao": "Em um futuro distópico, o líder de uma gangue de jovens ultraviolentos é capturado e submetido a um tratamento experimental de aversão para 'curá-lo' de sua maldade. Uma sátira perturbadora e estilizada sobre livre-arbítrio e controle social.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNGExMTY5YTAtNWRiOS00ZmVhLTliMjktMWExOTI0NjQ3NWYxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "categorias": [ "Crime", "Drama", "Sátira" ]
+  },
+  {
+    "nome": "O Sexto Sentido",
+    "diretor": "by M. Night Shyamalan",
+    "descricao": "Um psicólogo infantil tenta ajudar um menino assombrado que afirma ver pessoas mortas. À medida que a verdade sobre o dom do garoto vem à tona, ambos são levados a uma revelação chocante. Um suspense sobrenatural com uma das reviravoltas mais famosas do cinema.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjEzOWVhMGMtYjdmYi00MTk1LWFhNjMtNDYzNjNlOGFmMDQ2XkEyXkFqcGc@._V1_.jpg",
+    "categorias": [ "Suspense", "Terror", "Mistério" ]
+  },
+  {
+    "nome": "O Pianista",
+    "descricao": "Baseado na história real de Władysław Szpilman, um pianista judeu polonês que luta para sobreviver à destruição de Varsóvia durante a Segunda Guerra Mundial.",
+    "diretor": "by Roman Polanski",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/6/7/2/51672-the-pianist-0-1000-0-1500-crop.jpg?v=3eee5ac018",
+    "categorias": [ "Drama", "Guerra", "Biografia" ]
+  },
+  {
+    "nome": "A Rede Social",
+    "descricao": "A história da fundação do Facebook pelo estudante de Harvard Mark Zuckerberg e os litígios que se seguiram por aqueles que alegaram ter participado da criação do site.",
+    "diretor": "by David Fincher",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/nw/cm/pa/ai/sGQv3ZMZBDBnl3z42Q0mEQ5uiDe-0-1000-0-1500-crop.jpg?v=54ee59f7cd",
+    "categorias": [ "Drama", "Biografia", "Histórico" ]
+  },
+  {
+    "nome": "Touro Indomável",
+    "descricao": "A história de Jake LaMotta, um boxeador com talento para o pugilismo, mas com uma vida autodestrutiva e repleta de raiva, ciúme e sexo fora do ringue.",
+    "diretor": "by Martin Scorsese",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/0/9/5/6/50956-raging-bull-0-1000-0-1500-crop.jpg?v=b25f43f7b6",
+    "categorias": [ "Biografia", "Drama", "Esporte" ]
+  },
+  {
+    "nome": "A Vida é Bela",
+    "descricao": "Durante a Segunda Guerra Mundial, um judeu italiano usa uma mistura perfeita de vontade, humor e imaginação para proteger seu jovem filho dos horrores de um campo de concentração.",
+    "diretor": "by Roberto Benigni",
+    "imagem": "https://scontent.fguj4-1.fna.fbcdn.net/v/t39.30808-6/514248747_23926082247083626_3764973355222002927_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=WcUnNy_0Kv8Q7kNvwEECMC2&_nc_oc=AdmzkLVYTqwvzt-0aiuzeOLJ0WdssZF5cafqo9WS_w-3zBmPcqao_2jHyqjg8vZn0KdX5ngnTxz6NLwRoRcrtP8a&_nc_zt=23&_nc_ht=scontent.fguj4-1.fna&_nc_gid=q8jIeHTS-YCwQiuPXZdYHA&oh=00_AfiI_BPPdPtCxfAZA1p5AxYMCrlv0vXOV2kdR89s9bSr8g&oe=6929382B",
+    "categorias": [ "Drama", "Guerra", "Comédia" ]
+  },
+  {
+    "nome": "De Volta Para o Futuro",
+    "descricao": "Um adolescente é acidentalmente enviado 30 anos no passado em um DeLorean modificado e deve garantir que seus pais se apaixonem para garantir sua própria existência.",
+    "diretor": "by Robert Zemeckis",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/9/97/BackFuturePoster.jpg?20150401153011",
+    "categorias": [
+      "Ficção Científica",
+      "Aventura",
+      "Comédia"
+    ]
+  },
+  {
+    "nome": "O Tigre e o Dragão",
+    "descricao": "Na China do século XIX, uma guerreira rouba a espada 'Destino Verde' de um mestre de artes marciais, desencadeando uma caçada épica cheia de batalhas de Wuxia e romance proibido.",
+    "diretor": "by Ang Lee",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/1/9/0/5/51905-crouching-tiger-hidden-dragon-0-1000-0-1500-crop.jpg?v=6ce0305909",
+    "categorias": [
+      "Ação",
+      "Artes Marciais",
+      "Fantasia"
+    ]
+  },
+  {
+    "nome": "O Homem Elefante",
+    "descricao": "A história angustiante e inspiradora de Joseph Merrick, um homem gravemente desfigurado na Londres vitoriana que é resgatado do circo e tenta levar uma vida digna.",
+    "diretor": "by David Lynch",
+    "imagem": "https://a.ltrbxd.com/resized/film-poster/5/0/6/5/3/50653-the-elephant-man-0-1000-0-1500-crop.jpg?v=18fe6f5ee5",
+    "categorias": [
+      "Biografia",
+      "Drama",
+      "Histórico"
+    ]
+  },
+  {
+    "nome": "Toy Story",
+    "descricao": "O primeiro longa-metragem totalmente animado por computador. O filme conta a história de um grupo de brinquedos que ganham vida e a rivalidade entre o caubói Woody e o patrulheiro espacial Buzz Lightyear.",
+    "diretor": "by John Lasseter",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/a/a7/Toy_Story_1995.jpg",
+    "categorias": [
+      "Animação",
+      "Família",
+      "Aventura"
+    ]
+  },
+  {
+    "nome": "Seven: Os Sete Crimes Capitais",
+    "descricao": "Dois detetives (um veterano e um novato) investigam uma série de assassinatos horríveis inspirados nos sete pecados capitais, cometidos por um assassino em série metódico.",
+    "diretor": "by David Fincher",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/c536951f8840db9ae81aa7dc0b036ec9019543f85e3f4e2aec7ce0f9bccb5226.jpg",
+    "categorias": [
+      "Suspense",
+      "Crime"
+    ]
+  },
+  {
+    "nome": "Era Uma Vez em Hollywood",
+    "descricao": "Ambientado em 1969, o filme segue um ator de televisão decadente e seu dublê enquanto eles tentam se adaptar a uma indústria em constante mudança, tendo como pano de fundo os assassinatos de Manson.",
+    "diretor": "by Quentin Tarantino",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/29200e181171d758e6926705177b6e9995134d85bf522c37147eeeb8592f3241.jpg",
+    "categorias": [
+      "Drama",
+      "Comédia",
+      "Histórico"
+    ]
+  },
+  {
+    "nome": "Donnie Darko",
+    "descricao": "Um adolescente problemático escapa por pouco de um acidente bizarro e começa a ter visões de um coelho gigante chamado Frank, que o manipula para cometer uma série de crimes, enquanto o fim do mundo se aproxima.",
+    "diretor": "by Richard Kelly",
+    "imagem": "https://papelfilme.wordpress.com/wp-content/uploads/2013/06/04.jpg",
+    "categorias": [
+      "Ficção Científica",
+      "Mistério",
+      "Cult"
+    ]
+  },
+  {
+    "nome": "Birdman",
+    "descricao": "Um ator famoso por interpretar um super-herói icônico luta para montar uma peça ambiciosa na Broadway para recuperar sua carreira e provar seu valor artístico, tudo filmado em um aparente plano-sequência.",
+    "diretor": "by Alejandro G. Iñárritu",
+    "imagem": "https://www.tallengestore.com/cdn/shop/products/Birdman_or_The_Unexpected_Virtue_of_Ignorance_-_Hollywood_Movie_Graphic_Poster_374f10f0-e153-4b53-8141-a04b704f4f4a.jpg?v=1577449162",
+    "categorias": [
+      "Drama",
+      "Comédia"
+    ]
+  },
+  {
+    "nome": "Drive",
+    "descricao": "Um dublê de Hollywood trabalha como motorista de fuga para assaltos, mas sua vida muda drasticamente quando ele se apaixona por sua vizinha e se envolve com a máfia local.",
+    "diretor": "by Nicolas Winding Refn",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/c4b50a6a0880bb8c6e82d85a6a5995786d6fc7a4877c976c1a20799a8284c2d0.jpg",
+    "categorias": [
+      "Ação",
+      "Suspense"
+    ]
+  },
+  {
+    "nome": "E.T. - O Extraterrestre",
+    "descricao": "Um garoto solitário chamado Elliott faz amizade com um ser extraterrestre abandonado na Terra. Ele deve ajudar o alienígena a retornar para casa enquanto o protege do governo.",
+    "diretor": "by Steven Spielberg",
+    "imagem": "https://br.web.img3.acsta.net/medias/nmedia/18/95/16/34/20384584.jpg",
+    "categorias": [
+      "Ficção Científica",
+      "Aventura",
+      "Família",
+      "Clássico"
+    ]
+  },
+  {
+    "nome": "A Dama Oculta",
+    "descricao": "Durante uma viagem de trem pela Europa, uma jovem socialite tenta provar que uma velha inglesa que conheceu desapareceu misteriosamente, enquanto os outros passageiros negam sua existência.",
+    "diretor": "by Alfred Hitchcock",
+    "imagem": "https://br.web.img2.acsta.net/medias/nmedia/18/96/76/47/20488011.jpg",
+    "categorias": [
+      "Suspense",
+      "Mistério"
+    ]
+  },
+  {
+    "nome": "Star Wars: Uma Nova Esperança",
+    "descricao": "Um fazendeiro de um planeta deserto se junta a um cavaleiro Jedi, um piloto mercenário e dois dróides em uma missão para resgatar uma princesa e lutar contra o maligno Império Galáctico.",
+    "diretor": "by George Lucas",
+    "imagem": "https://br.web.img2.acsta.net/medias/nmedia/18/91/98/26/20172772.jpg",
+    "categorias": [
+      "Ficção Científica",
+      "Aventura",
+      "Ação"
+    ]
+  },
+  {
+    "nome": "Cisne Negro",
+    "descricao": "Uma bailarina ambiciosa consegue o papel principal em 'O Lago dos Cisnes', mas a pressão e a rivalidade com uma nova dançarina desencadeiam uma espiral de perfeccionismo e colapso psicológico.",
+    "diretor": "by Darren Aronofsky",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/e56cb9c79bf312d0028ccd980bfd57649aaaaf90139fb633fbeffe41d86106aa.jpg",
+    "categorias": [
+      "Suspense",
+      "Drama"
+    ]
+  },
+  {
+    "nome": "A Bela e a Fera",
+    "descricao": "Uma jovem inteligente aceita se tornar prisioneira em um castelo em troca da liberdade de seu pai, descobrindo que o castelo é habitado por uma Fera e por objetos animados.",
+    "diretor": "by Gary Trousdale, Kirk Wise",
+    "imagem": "https://play-lh.googleusercontent.com/8Z31HWpuQMGWx7DVHzbBdpI5KhDm1kZ2vQgsM5F9ZSocpbTNmKZ6ckFXmsHJ2fco03pTVA",
+    "categorias": [
+      "Animação",
+      "Musical",
+      "Romance",
+      "Fantasia"
+    ]
+  },
+  {
+    "nome": "Era Uma Vez na América",
+    "descricao": "O ambicioso épico de Sergio Leone que traça a vida de Noodles, um gângster judeu de Nova York, através de várias décadas de ascensão e queda.",
+    "diretor": "by Sergio Leone",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/858f9fcdebaab3ddaa71c989fcdb56ae2f926b38b8454eccbb3aba1fddf83dda.jpg",
+    "categorias": [
+      "Crime",
+      "Drama"
+    ]
+  },
+  {
+    "nome": "Meu Amigo Totoro",
+    "descricao": "Duas jovens irmãs se mudam para o campo com o pai e descobrem que sua nova casa é cercada por espíritos da floresta, incluindo o amigável e majestoso Totoro.",
+    "diretor": "by Hayao Miyazaki",
+    "imagem": "https://www.nossocinema.com.br/wp-content/uploads/2020/02/anbfqPrHvgjZWF3tZg2J0RDmxty-724x1024.jpg",
+    "categorias": [
+      "Animação",
+      "Fantasia"
+    ]
+  },
+  {
+    "nome": "Zodíaco",
+    "descricao": "Baseado em fatos reais, o filme acompanha a obsessiva caça ao notório 'Assassino do Zodíaco', que aterrorizou São Francisco durante os anos 60 e 70.",
+    "diretor": "by David Fincher",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/0120ad39d82f897ec0cbf2e70c3253a202d6fa3d3c8421085f21b1a14754ca57.jpg",
+    "categorias": [
+      "Suspense",
+      "Mistério"
+    ]
+  },
+  {
+    "nome": "O Exorcista",
+    "descricao": "Uma atriz de Washington D.C. procura ajuda de dois padres quando sua filha de 12 anos demonstra mudanças aterrorizantes de personalidade e comportamento.",
+    "diretor": "by William Friedkin",
+    "imagem": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/2353-cartaz.jpg",
+    "categorias": [
+      "Terror",
+      "Clássico"
+    ]
+  },
+  {
+    "nome": "A Noite dos Mortos Vivos",
+    "descricao": "Sete pessoas estão presas em uma fazenda rural na Pensilvânia, buscando refúgio de uma horda crescente de mortos-vivos comedores de carne humana.",
+    "diretor": "by George A. Romero",
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/8/8c/A_Noite_dos_Mortos-Vivos_%281968%29.jpg",
+    "categorias": [
+      "Terror",
+      "Cult",
+      "Clássico"
+    ]
+  },
+  {
+    "nome": "Soul",
+    "descricao": "Joe Gardner é um professor de música que sonha em se tornar um pianista de jazz profissional. Quando ele finalmente consegue a grande chance de sua vida, um acidente o transporta para o 'Pré-Vida', um lugar onde novas almas desenvolvem suas personalidades antes de irem para a Terra. Lá, ele se une à alma 22, que não vê graça na experiência humana, em uma jornada para voltar ao seu corpo e descobrir o verdadeiro sentido da vida.",
+    "diretor": "by Pete Docter & Kemp Powers",
+    "imagem": "https://play-lh.googleusercontent.com/DBLnyRbxMaS7ijAYIONV-HzfIX2vgTma9_QZEIk_9CzjMNKdNXPYRr4CyTnYwAAz2PODvjfr25kWmZinSavd",
+    "categorias": [
+      "Animação",
+      "Família",
+      "Fantasia",
+      "Música"
+    ]
+  },
+  {
+    "nome": "Fantástico Senhor Raposo",
+    "descricao": "O Sr. Raposo prometeu à sua esposa que deixaria a vida de roubar galinhas, mas a tentação de um último grande golpe contra três fazendeiros malvados é forte demais. A retaliação dos fazendeiros força o Sr. Raposo e sua comunidade de animais a se unirem para sobreviver. Uma animação em stop-motion charmosa e espirituosa de Wes Anderson.",
+    "diretor": "by Wes Anderson",
+    "imagem": "https://i.redd.it/r3bk3cdwa05f1.jpeg",
+    "categorias": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Stop-motion"
+    ]
+  },
+  {
+    "nome": "Ilha dos Cachorros",
+    "descricao": "Em um Japão distópico, todos os cães são exilados para uma ilha de lixo devido a uma 'gripe canina'. Um garoto de 12 anos, Atari, viaja para a ilha em busca de seu cachorro, Spots, e se junta a um bando de vira-latas em uma jornada épica. Outra obra-prima em stop-motion de Wes Anderson.",
+    "diretor": "by Wes Anderson",
+    "imagem": "https://a.ltrbxd.com/resized/sm/upload/z2/5l/zn/to/uMcbu3qVseJGH24xUAyIVzmcQV4-0-1000-0-1500-crop.jpg?v=8bc488a9ff",
+    "categorias": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Stop-motion"
+    ]
+  }
+]
